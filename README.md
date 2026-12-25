@@ -7,4 +7,4 @@ This is my first GitHub repository.
 - Learning basic GitHub workflow
 
 ## Author
-Vishakh Nagaraj
+Vish
